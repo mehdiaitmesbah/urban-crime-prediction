@@ -1,0 +1,5 @@
+"methode","RMSE"
+"Apprentissage",0.138316222084773
+"CV 10 plis",0.142097416406561
+"LOOCV",0.141984458906737
+"Bootstrap hors sac",0.143555726538231

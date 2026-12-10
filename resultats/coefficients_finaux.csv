@@ -1,0 +1,128 @@
+"modele","terme","coefficient"
+"Lineaire","(Intercept)",0.348295646069664
+"Lineaire","PctVacantBoarded",0.0419274770803134
+"Lineaire","pctWPubAsst",0.0417045851204642
+"Lineaire","PctHousOwnOcc",0.014727216063523
+"Lineaire","agePct12t29",-0.07817849788629
+"Lineaire","PopDens",0.0215055616849454
+"Lineaire","TotalPctDiv",0.144133447893509
+"Lineaire","PctUsePubTrans",0.00908820938735212
+"Lineaire","NumStreet",0.294699893464791
+"Lineaire","PctNotSpeakEnglWell",0.12805381276092
+"Lineaire","medIncome",0.109320342711574
+"Lineaire","pctWInvInc",-0.147796687173272
+"Lineaire","racepctblack",0.185316961219784
+"Lineaire","PctKids2Par",-0.361598626311672
+"Lineaire","PctHousNoPhone",-0.0578565465539354
+"Lineaire","PctUnemployed",-0.068810475410656
+"Lineaire","PctPopUnderPov",0.0662235815109531
+"Lineaire","PctIlleg",0.158177792111336
+"exhaustive","(Intercept)",0.198249516550111
+"exhaustive","TotalPctDiv",0.184932078202991
+"exhaustive","NumStreet",0.303775919841803
+"exhaustive","PctNotSpeakEnglWell",0.17510381444586
+"exhaustive","racepctblack",0.23154720421661
+"exhaustive","PctKids2Par",-0.279253092062544
+"exhaustive","PctIlleg",0.183418957450388
+"forward","(Intercept)",0.198249516550111
+"forward","TotalPctDiv",0.184932078202991
+"forward","NumStreet",0.303775919841803
+"forward","PctNotSpeakEnglWell",0.17510381444586
+"forward","racepctblack",0.23154720421661
+"forward","PctKids2Par",-0.279253092062544
+"forward","PctIlleg",0.183418957450388
+"backward","(Intercept)",0.198249516550111
+"backward","TotalPctDiv",0.184932078202991
+"backward","NumStreet",0.303775919841803
+"backward","PctNotSpeakEnglWell",0.17510381444586
+"backward","racepctblack",0.23154720421661
+"backward","PctKids2Par",-0.279253092062544
+"backward","PctIlleg",0.183418957450388
+"Lasso","(Intercept)",0.299287277625037
+"Lasso","PctVacantBoarded",0
+"Lasso","pctWPubAsst",0
+"Lasso","PctHousOwnOcc",0
+"Lasso","agePct12t29",0
+"Lasso","PopDens",0
+"Lasso","TotalPctDiv",0.0892268110224528
+"Lasso","PctUsePubTrans",0
+"Lasso","NumStreet",0.186601364582976
+"Lasso","PctNotSpeakEnglWell",0.0646905577821593
+"Lasso","medIncome",0
+"Lasso","pctWInvInc",0
+"Lasso","racepctblack",0.101346498926501
+"Lasso","PctKids2Par",-0.325960783480872
+"Lasso","PctHousNoPhone",0
+"Lasso","PctUnemployed",0
+"Lasso","PctPopUnderPov",0
+"Lasso","PctIlleg",0.257952145021418
+"Ridge","(Intercept)",0.199356026764041
+"Ridge","PctVacantBoarded",0.0609094479781569
+"Ridge","pctWPubAsst",0.0608620044261581
+"Ridge","PctHousOwnOcc",-0.0435826199071404
+"Ridge","agePct12t29",-0.0369065901833126
+"Ridge","PopDens",0.0494417372318452
+"Ridge","TotalPctDiv",0.128218833062438
+"Ridge","PctUsePubTrans",0.034874040260177
+"Ridge","NumStreet",0.20255085163666
+"Ridge","PctNotSpeakEnglWell",0.0582509009928221
+"Ridge","medIncome",0.00955792032439077
+"Ridge","pctWInvInc",-0.0852083321627058
+"Ridge","racepctblack",0.13563179207934
+"Ridge","PctKids2Par",-0.144307457895185
+"Ridge","PctHousNoPhone",0.0230696774189528
+"Ridge","PctUnemployed",0.0211879385035052
+"Ridge","PctPopUnderPov",0.0269045162802728
+"Ridge","PctIlleg",0.146980296178692
+"Lineaire_restreint","(Intercept)",0.352646982919716
+"Lineaire_restreint","medIncome",0.108416218671204
+"Lineaire_restreint","PctIlleg",0.183941852151826
+"Lineaire_restreint","PctKids2Par",-0.382583762038022
+"Lineaire_restreint","NumStreet",0.314456156428289
+"Lineaire_restreint","TotalPctDiv",0.13123206609462
+"Lineaire_restreint","PctNotSpeakEnglWell",0.140158191981716
+"Lineaire_restreint","agePct12t29",-0.0695454085665176
+"Lineaire_restreint","pctWInvInc",-0.109330541015459
+"Lineaire_restreint","racepctblack",0.183820890903588
+"Polynome","(Intercept)",0.325524369177354
+"Polynome","poly(medIncome, 3, raw = TRUE)1",0.5341509477145
+"Polynome","poly(medIncome, 3, raw = TRUE)2",-1.00309029142982
+"Polynome","poly(medIncome, 3, raw = TRUE)3",0.662921680078383
+"Polynome","PctIlleg",0.1736478100805
+"Polynome","PctKids2Par",-0.398807709359984
+"Polynome","NumStreet",0.306230233722475
+"Polynome","TotalPctDiv",0.115519363351062
+"Polynome","PctNotSpeakEnglWell",0.142078740120491
+"Polynome","agePct12t29",-0.0685174090857559
+"Polynome","pctWInvInc",-0.112283530165247
+"Polynome","racepctblack",0.190313358387316
+"Spline_B","(Intercept)",0.349358703284615
+"Spline_B","bs(medIncome, knots = knots_bs)1",-0.0753905100263069
+"Spline_B","bs(medIncome, knots = knots_bs)2",0.0873306325311865
+"Spline_B","bs(medIncome, knots = knots_bs)3",0.0611872379659149
+"Spline_B","bs(medIncome, knots = knots_bs)4",0.0760775004848406
+"Spline_B","bs(medIncome, knots = knots_bs)5",0.0762529875739821
+"Spline_B","bs(medIncome, knots = knots_bs)6",0.101230416962037
+"Spline_B","bs(medIncome, knots = knots_bs)7",0.146119041707446
+"Spline_B","bs(medIncome, knots = knots_bs)8",0.157453825212594
+"Spline_B","PctIlleg",0.168056675145934
+"Spline_B","PctKids2Par",-0.406186152285089
+"Spline_B","NumStreet",0.307471115225419
+"Spline_B","TotalPctDiv",0.104676618454115
+"Spline_B","PctNotSpeakEnglWell",0.147365399741134
+"Spline_B","agePct12t29",-0.0663364842917938
+"Spline_B","pctWInvInc",-0.116641169056055
+"Spline_B","racepctblack",0.193200461183066
+"Spline_naturelle","(Intercept)",0.376202427095251
+"Spline_naturelle","ns(medIncome, knots = knots_ns, Boundary.knots = bounds)1",0.0402321380436115
+"Spline_naturelle","ns(medIncome, knots = knots_ns, Boundary.knots = bounds)2",0.0341945728712573
+"Spline_naturelle","ns(medIncome, knots = knots_ns, Boundary.knots = bounds)3",0.131291128364922
+"Spline_naturelle","ns(medIncome, knots = knots_ns, Boundary.knots = bounds)4",0.0623963098878356
+"Spline_naturelle","PctIlleg",0.169998028446757
+"Spline_naturelle","PctKids2Par",-0.406582884358885
+"Spline_naturelle","NumStreet",0.304482349025361
+"Spline_naturelle","TotalPctDiv",0.105377551786296
+"Spline_naturelle","PctNotSpeakEnglWell",0.146345966834932
+"Spline_naturelle","agePct12t29",-0.0688594176994009
+"Spline_naturelle","pctWInvInc",-0.116963648382867
+"Spline_naturelle","racepctblack",0.190356029765687
